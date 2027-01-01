@@ -19,6 +19,6 @@ To transition into the IT industry, secure my first opportunity as a fresher, an
 
 I'm using GitHub to document my learning, showcase projects, and share my progress.
 
-📫 **Reach me:** [pkolheratik750@gmail.com](mailto:pkolheratik750@gmail.com)
+📫 **Reach me:** [work.pratikkolhe@gmail.com](mailto:work.pratikkolhe@gmail.com)
 
 **Learning, building, and moving forward. 🚀**
